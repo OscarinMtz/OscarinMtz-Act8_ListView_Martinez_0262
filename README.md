@@ -1,16 +1,10 @@
-# myapp
+# Act8_ListView_Martinez_0262
+listview en flutter 
 
-A new Flutter project.
+<img width="650" height="685" alt="image" src="https://github.com/user-attachments/assets/069fc8c9-c1de-42c0-a5b7-5969d5a74517" />
 
-## Getting Started
+###En Android
 
-This project is a starting point for a Flutter application.
+<img width="374" height="593" alt="image" src="https://github.com/user-attachments/assets/17e66c93-6b3f-4976-8095-3570d6aee5d0" />
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
